@@ -1,4 +1,4 @@
-# student-marks-management-system
+
 # Student Marks Management System
 
 ## About
